@@ -21,4 +21,4 @@ O BibliBusQ é um sistema de busca, onde ajuda o estudante a saber se a obra que
 > ![resultado da busca no biblibusq](https://cdn.discordapp.com/attachments/1090998886463705164/1125824316437704794/1NquLhlBmIQkKzFrFNTsXu8h-2FIhs8Qc4Xq_UolOUywKfSVqVa8AizSvExEk4XM.png)
 
 ## O BibliBusQ foi aplicado na biblioteca?
-Ainda não, é apenas um projeto do meu grupo para o TCC de finalizar o curso de técnico em informática.
+Ainda não, é apenas um projeto de TCC (Trabalho de Conclusão de Curso) para finalizar o curso de técnico em informática.
